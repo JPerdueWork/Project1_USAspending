@@ -1,0 +1,53 @@
+There are 15367 contracts from 2024-2025 fiscal years
+
+Endpoint 1 - Contracts Bought By NASA
+{'internal_id': 311267295, 
+'Award ID': 'NAS1510000', 
+'Recipient Name': 'THE BOEING COMPANY', 
+'Start Date': '1993-11-15', 
+'End Date': '2028-09-30', 
+'Award Amount': 22674757232.93, 
+'Total Outlays': 2746168689.53, 
+'Awarding Agency': 'National Aeronautics and Space Administration', 
+'Awarding Sub Agency': 'National Aeronautics and Space Administration', 
+'Contract Award Type': 'DEFINITIVE CONTRACT', 
+'recipient_id': '690fafd3-ecd8-1228-92a0-07aa28dd1ee2-C', 
+'Place of Performance State Code': 'TX', 
+'Place of Performance Zip5': '77058', 
+'NAICS': {'code': '336414', 'description': 'GUIDED MISSILE AND SPACE VEHICLE MANUFACTURING'}, 
+'PSC': {'code': 'AR62', 'description': 'R&D- SPACE: STATION (APPLIED RESEARCH/EXPLORATORY DEVELOPMENT)'}, 
+'Description': 'INTERNATIONAL SPACE STATION', 'Last Modified Date': '2026-11-20 11:14:14', 
+'awarding_agency_id': 862, 'agency_slug': 'national-aeronautics-and-space-administration', 
+'generated_internal_id': 'CONT_AWD_NAS1510000_8000_-NONE-_-NONE-'}
+
+Endpoint 2 - Agency Specific
+{'agency_id': 862, 
+'toptier_code': '080', 
+'abbreviation': 'NASA', 
+'agency_name': 'National Aeronautics and Space Administration', 
+'congressional_justification_url': 'https://www.nasa.gov/cj', 
+'active_fy': '2026', 'active_fq': '4', 
+'outlay_amount': 25207667307.22, \
+'obligated_amount': 28498713668.34, 
+'budget_authority_amount': 39894143573.84, 
+'current_total_budget_authority_amount': 14142952299307.62, 
+'percentage_of_total_budget_authority': 0.0028207790516123744, 
+'agency_slug': 'national-aeronautics-and-space-administration'}
+
+Endpoint 3 - Transactions
+{'Award ID': '693JF726F00030N', 
+'Recipient Name': 'TOTE SERVICES, LLC', 
+'Transaction Amount': 482028000.0, 
+'Action Date': '2026-09-30', 
+'Award Type': 'DELIVERY ORDER', 
+'Awarding Agency': 'Department of Transportation', 
+'Awarding Sub Agency': 'Maritime Administration', 
+'naics_code': '336611', 
+'naics_description': 'SHIP BUILDING AND REPAIRING', 
+'generated_internal_id': 'CONT_AWD_693JF726F00030N_6938_693JF719D000002_6938', 
+'internal_id': 359180178}
+
+
+QUESTIONS USE
+1. EP1: Start Date, End Date, recipient_id, Recipient Name, Award Amount, Awarding Agency(Always NASA)
+2. EP1: Awarding Sub Agency(NASA is listed sometimes as this), Start Date, End Date, 
