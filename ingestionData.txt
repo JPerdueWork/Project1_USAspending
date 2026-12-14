@@ -1,5 +1,3 @@
-There are 15367 contracts from 2024-2025 fiscal years
-
 Endpoint 1 - Contracts Bought By NASA
 {'internal_id': 311267295, 
 'Award ID': 'NAS1510000', 
@@ -22,21 +20,7 @@ Endpoint 1 - Contracts Bought By NASA
 'agency_slug': 'national-aeronautics-and-space-administration', 
 'generated_internal_id': 'CONT_AWD_NAS1510000_8000_-NONE-_-NONE-'}
 
-Endpoint 2 - Agency Specific
-{'agency_id': 862, 
-'toptier_code': '080', 
-'abbreviation': 'NASA', 
-'agency_name': 'National Aeronautics and Space Administration', 
-'congressional_justification_url': 'https://www.nasa.gov/cj', 
-'active_fy': '2026', 'active_fq': '4', 
-'outlay_amount': 25207667307.22, \
-'obligated_amount': 28498713668.34, 
-'budget_authority_amount': 39894143573.84, 
-'current_total_budget_authority_amount': 14142952299307.62, 
-'percentage_of_total_budget_authority': 0.0028207790516123744, 
-'agency_slug': 'national-aeronautics-and-space-administration'}
-
-Endpoint 3 - Transactions
+Endpoint 2 - Transactions
 {'Award ID': '693JF726F00030N', 
 'Recipient Name': 'TOTE SERVICES, LLC', 
 'Transaction Amount': 482028000.0, 
@@ -49,7 +33,28 @@ Endpoint 3 - Transactions
 'generated_internal_id': 'CONT_AWD_693JF726F00030N_6938_693JF719D000002_6938', 
 'internal_id': 359180178}
 
-
-QUESTIONS USE
-1. EP1: Start Date, End Date, recipient_id, Recipient Name, Award Amount, Awarding Agency(Always NASA)
-2. EP1: Awarding Sub Agency(NASA is listed sometimes as this), Start Date, End Date, 
+Calendar
+calendar_date - 2000-07-01
+calendar_year - 2000
+calendar_month - 7
+day_of_week - Saturday
+day_of_week_number - 6
+fiscal_year - 2001
+fiscal_quarter - 1
+fiscal_period - 1
+fiscal_quarter_name - FY2001-Q1
+fiscal_period_name - FY2001-P01
+is_weekend - True
+is_holiday - False
+holiday_name - 
+is_business_day - False
+business_day_of_period
+business_day_index - 0
+is_last_business_day_of_period - False
+is_last_business_day_of_quarter - False
+is_last_business_day_of_fiscal_year - False
+previous_business_day - 2000-06-30
+next_business_day - 2000-07-03
+close_for_period - 
+close_workday - 
+is_close_deadline - False
