@@ -1,0 +1,280 @@
+<svg class="light" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1079.44 628.5" width="1079.44" height="628.5" id="mcf573d__root" data-diagram-type="er">
+  <style data-mercat-style="universal">.mercat text{font-family:'Google Sans',Roboto,Arial,sans-serif;fill:var(--m-text);dominant-baseline:central}.mercat .t-code{font-family:'Google Sans Mono','Roboto Mono',monospace}.mercat .m-node .m-shape{fill:var(--m-node-fill);stroke:var(--m-node-stroke);stroke-width:1.5px}.mercat .m-edge .m-path{fill:none;stroke:var(--m-line);stroke-width:1.5px}.mercat .m-edge-label .m-pill-bg,.mercat .m-edge-label .m-shape{fill:var(--m-pill-bg);stroke:var(--m-pill-border);stroke-width:1px}.mercat .m-edge-label .m-label{fill:var(--m-text-sec)}.mercat .t-label-strong{font-size:13px;font-weight:700}.mercat .t-edge{font-size:11px;font-weight:400}.mercat .t-code{font-size:11px;font-weight:400}.mercat .t-micro{font-size:8px;font-weight:600}</style>
+  <style data-mercat-style="theme-light">#mcf573d__root{--m-bg:#ffffff;--m-text:#1f1f1f;--m-text-sec:#797979;--m-line:#545454;--m-node-fill:#f8f9fa;--m-node-stroke:#747775;--m-group-hdr:#f4f4f4;--m-pill-bg:#fbfbfb;--m-pill-border:#d7d7d7;--m-key-badge:#e9e9e9}</style>
+  <style data-mercat-style="theme-dark">#mcf573d__root.dark{--m-bg:#1f1f1f;--m-text:#e3e3e3;--m-text-sec:#959595;--m-line:#bfbfbf;--m-node-fill:#2d2e30;--m-node-stroke:#8e918f;--m-group-hdr:#292929;--m-pill-bg:#232323;--m-pill-border:#424242;--m-key-badge:#333333}</style>
+  <style data-mercat-style="type">#mcf573d__root .m-node&gt;.m-shape{stroke-width:1px}#mcf573d__root .m-node .er-header{fill:var(--m-group-hdr);stroke:var(--m-node-stroke);stroke-width:1px}#mcf573d__root .m-node .er-divider{fill:none;stroke:var(--m-node-stroke);stroke-width:1px}#mcf573d__root .m-node .er-attr-type{fill:var(--m-text-sec)}#mcf573d__root .m-node .er-key-badge{fill:var(--m-key-badge);stroke:none}#mcf573d__root .m-node .er-key-badge-text{fill:var(--m-text)}</style>
+  <g class="mercat mercat-er" transform="translate(-35, 23.5)">
+    <defs>
+      <marker id="mcf573d__mk-only-one" refX="13.5" refY="4.8" markerWidth="13.5" markerHeight="9.6" markerUnits="userSpaceOnUse" orient="auto-start-reverse">
+        <path d="M 0 4.8 L 13.5 4.8 M 10.5 0.8 L 10.5 8.8 M 7 0.8 L 7 8.8" class="m-marker" fill="none" stroke="var(--m-line)" stroke-width="1.25" stroke-linecap="round"/>
+      </marker>
+      <marker id="mcf573d__mk-zero-many" refX="20" refY="5" markerWidth="20" markerHeight="10" markerUnits="userSpaceOnUse" orient="auto-start-reverse">
+        <path d="M 0 5 L 20 5 M 20 0.7 L 13 5 L 20 9.3" class="m-marker" fill="none" stroke="var(--m-line)" stroke-width="1.25" stroke-linejoin="round" stroke-linecap="round"/>
+        <circle cx="8.9" cy="5" r="2.6" class="m-marker" fill="var(--m-bg)" stroke="var(--m-line)" stroke-width="1.25"/>
+      </marker>
+    </defs>
+    <g class="m-node m-node--rect" id="mcf573d__node__silver_5fcalendar" data-role="vertex">
+      <rect x="50" y="50" width="305.66" height="540" class="m-shape"/>
+      <rect x="50" y="50" width="305.66" height="34" class="m-shape er-header"/>
+      <line x1="50" y1="84" x2="355.66" y2="84" class="er-divider"/>
+      <text x="202.83" y="67" class="m-label t-label-strong" text-anchor="middle">silver_calendar</text>
+      <g class="m-node m-field" id="mcf573d__field__silver_5fcalendar__calendar_5fdate" data-role="member">
+        <rect x="56" y="88" width="19.12" height="14" rx="2" ry="2" class="er-key-badge"/>
+        <text x="65.56" y="95" class="m-label er-key-badge-text t-micro" text-anchor="middle">PK</text>
+        <text x="83.12" y="95" class="m-label er-attr-type t-code" text-anchor="start">date</text>
+        <text x="347.66" y="95" class="m-label er-attr-name t-code" text-anchor="end">calendar_date</text>
+      </g>
+      <g class="m-node m-field" id="mcf573d__field__silver_5fcalendar__calendar_5fyear" data-role="member">
+        <text x="58" y="117" class="m-label er-attr-type t-code" text-anchor="start">int</text>
+        <text x="347.66" y="117" class="m-label er-attr-name t-code" text-anchor="end">calendar_year</text>
+      </g>
+      <g class="m-node m-field" id="mcf573d__field__silver_5fcalendar__calendar_5fmonth" data-role="member">
+        <text x="58" y="139" class="m-label er-attr-type t-code" text-anchor="start">int</text>
+        <text x="347.66" y="139" class="m-label er-attr-name t-code" text-anchor="end">calendar_month</text>
+      </g>
+      <g class="m-node m-field" id="mcf573d__field__silver_5fcalendar__day_5fof_5fweek" data-role="member">
+        <text x="58" y="161" class="m-label er-attr-type t-code" text-anchor="start">string</text>
+        <text x="347.66" y="161" class="m-label er-attr-name t-code" text-anchor="end">day_of_week</text>
+      </g>
+      <g class="m-node m-field" id="mcf573d__field__silver_5fcalendar__day_5fof_5fweek_5fnumber" data-role="member">
+        <text x="58" y="183" class="m-label er-attr-type t-code" text-anchor="start">int</text>
+        <text x="347.66" y="183" class="m-label er-attr-name t-code" text-anchor="end">day_of_week_number</text>
+      </g>
+      <g class="m-node m-field" id="mcf573d__field__silver_5fcalendar__is_5fweekend" data-role="member">
+        <text x="58" y="205" class="m-label er-attr-type t-code" text-anchor="start">boolean</text>
+        <text x="347.66" y="205" class="m-label er-attr-name t-code" text-anchor="end">is_weekend</text>
+      </g>
+      <g class="m-node m-field" id="mcf573d__field__silver_5fcalendar__is_5fholiday" data-role="member">
+        <text x="58" y="227" class="m-label er-attr-type t-code" text-anchor="start">boolean</text>
+        <text x="347.66" y="227" class="m-label er-attr-name t-code" text-anchor="end">is_holiday</text>
+      </g>
+      <g class="m-node m-field" id="mcf573d__field__silver_5fcalendar__holiday_5fname" data-role="member">
+        <text x="58" y="249" class="m-label er-attr-type t-code" text-anchor="start">string</text>
+        <text x="347.66" y="249" class="m-label er-attr-name t-code" text-anchor="end">holiday_name</text>
+      </g>
+      <g class="m-node m-field" id="mcf573d__field__silver_5fcalendar__is_5fbusiness_5fday" data-role="member">
+        <text x="58" y="271" class="m-label er-attr-type t-code" text-anchor="start">boolean</text>
+        <text x="347.66" y="271" class="m-label er-attr-name t-code" text-anchor="end">is_business_day</text>
+      </g>
+      <g class="m-node m-field" id="mcf573d__field__silver_5fcalendar__previous_5fbusiness_5fday" data-role="member">
+        <text x="58" y="293" class="m-label er-attr-type t-code" text-anchor="start">date</text>
+        <text x="347.66" y="293" class="m-label er-attr-name t-code" text-anchor="end">previous_business_day</text>
+      </g>
+      <g class="m-node m-field" id="mcf573d__field__silver_5fcalendar__next_5fbusiness_5fday" data-role="member">
+        <text x="58" y="315" class="m-label er-attr-type t-code" text-anchor="start">date</text>
+        <text x="347.66" y="315" class="m-label er-attr-name t-code" text-anchor="end">next_business_day</text>
+      </g>
+      <g class="m-node m-field" id="mcf573d__field__silver_5fcalendar__fiscal_5fyear" data-role="member">
+        <text x="58" y="337" class="m-label er-attr-type t-code" text-anchor="start">int</text>
+        <text x="347.66" y="337" class="m-label er-attr-name t-code" text-anchor="end">fiscal_year</text>
+      </g>
+      <g class="m-node m-field" id="mcf573d__field__silver_5fcalendar__fiscal_5fquarter" data-role="member">
+        <text x="58" y="359" class="m-label er-attr-type t-code" text-anchor="start">int</text>
+        <text x="347.66" y="359" class="m-label er-attr-name t-code" text-anchor="end">fiscal_quarter</text>
+      </g>
+      <g class="m-node m-field" id="mcf573d__field__silver_5fcalendar__fiscal_5fquarter_5fname" data-role="member">
+        <text x="58" y="381" class="m-label er-attr-type t-code" text-anchor="start">string</text>
+        <text x="347.66" y="381" class="m-label er-attr-name t-code" text-anchor="end">fiscal_quarter_name</text>
+      </g>
+      <g class="m-node m-field" id="mcf573d__field__silver_5fcalendar__fiscal_5fperiod" data-role="member">
+        <text x="58" y="403" class="m-label er-attr-type t-code" text-anchor="start">int</text>
+        <text x="347.66" y="403" class="m-label er-attr-name t-code" text-anchor="end">fiscal_period</text>
+      </g>
+      <g class="m-node m-field" id="mcf573d__field__silver_5fcalendar__fiscal_5fperiod_5fname" data-role="member">
+        <text x="58" y="425" class="m-label er-attr-type t-code" text-anchor="start">string</text>
+        <text x="347.66" y="425" class="m-label er-attr-name t-code" text-anchor="end">fiscal_period_name</text>
+      </g>
+      <g class="m-node m-field" id="mcf573d__field__silver_5fcalendar__business_5fday_5fof_5fperiod" data-role="member">
+        <text x="58" y="447" class="m-label er-attr-type t-code" text-anchor="start">int</text>
+        <text x="347.66" y="447" class="m-label er-attr-name t-code" text-anchor="end">business_day_of_period</text>
+      </g>
+      <g class="m-node m-field" id="mcf573d__field__silver_5fcalendar__business_5fday_5findex" data-role="member">
+        <text x="58" y="469" class="m-label er-attr-type t-code" text-anchor="start">int</text>
+        <text x="347.66" y="469" class="m-label er-attr-name t-code" text-anchor="end">business_day_index</text>
+      </g>
+      <g class="m-node m-field" id="mcf573d__field__silver_5fcalendar__is_5flast_5fbusiness_5fday_5fof_5fperiod" data-role="member">
+        <text x="58" y="491" class="m-label er-attr-type t-code" text-anchor="start">boolean</text>
+        <text x="347.66" y="491" class="m-label er-attr-name t-code" text-anchor="end">is_last_business_day_of_period</text>
+      </g>
+      <g class="m-node m-field" id="mcf573d__field__silver_5fcalendar__is_5flast_5fbusiness_5fday_5fof_5fquarter" data-role="member">
+        <text x="58" y="513" class="m-label er-attr-type t-code" text-anchor="start">boolean</text>
+        <text x="347.66" y="513" class="m-label er-attr-name t-code" text-anchor="end">is_last_business_day_of_quarter</text>
+      </g>
+      <g class="m-node m-field" id="mcf573d__field__silver_5fcalendar__is_5flast_5fbusiness_5fday_5fof_5ffiscal_5fyear" data-role="member">
+        <text x="58" y="535" class="m-label er-attr-type t-code" text-anchor="start">boolean</text>
+        <text x="347.66" y="535" class="m-label er-attr-name t-code" text-anchor="end">is_last_business_day_of_fiscal_year</text>
+      </g>
+      <g class="m-node m-field" id="mcf573d__field__silver_5fcalendar__is_5fclose_5fdeadline" data-role="member">
+        <text x="58" y="557" class="m-label er-attr-type t-code" text-anchor="start">boolean</text>
+        <text x="347.66" y="557" class="m-label er-attr-name t-code" text-anchor="end">is_close_deadline</text>
+      </g>
+      <g class="m-node m-field" id="mcf573d__field__silver_5fcalendar__close_5fworkday" data-role="member">
+        <text x="58" y="579" class="m-label er-attr-type t-code" text-anchor="start">int</text>
+        <text x="347.66" y="579" class="m-label er-attr-name t-code" text-anchor="end">close_workday</text>
+      </g>
+    </g>
+    <g class="m-node m-node--rect" id="mcf573d__node__silver_5fawards" data-role="vertex">
+      <rect x="475.66" y="-8.5" width="272.61" height="408" class="m-shape"/>
+      <rect x="475.66" y="-8.5" width="272.61" height="34" class="m-shape er-header"/>
+      <line x1="475.66" y1="25.5" x2="748.27" y2="25.5" class="er-divider"/>
+      <text x="611.97" y="8.5" class="m-label t-label-strong" text-anchor="middle">silver_awards</text>
+      <g class="m-node m-field" id="mcf573d__field__silver_5fawards__generated_5finternal_5fid" data-role="member">
+        <rect x="481.66" y="29.5" width="19.12" height="14" rx="2" ry="2" class="er-key-badge"/>
+        <text x="491.22" y="36.5" class="m-label er-key-badge-text t-micro" text-anchor="middle">PK</text>
+        <text x="508.78" y="36.5" class="m-label er-attr-type t-code" text-anchor="start">string</text>
+        <text x="740.27" y="36.5" class="m-label er-attr-name t-code" text-anchor="end">generated_internal_id</text>
+      </g>
+      <g class="m-node m-field" id="mcf573d__field__silver_5fawards__award_5fid" data-role="member">
+        <text x="483.66" y="58.5" class="m-label er-attr-type t-code" text-anchor="start">string</text>
+        <text x="740.27" y="58.5" class="m-label er-attr-name t-code" text-anchor="end">award_id</text>
+      </g>
+      <g class="m-node m-field" id="mcf573d__field__silver_5fawards__recipient_5fid" data-role="member">
+        <text x="483.66" y="80.5" class="m-label er-attr-type t-code" text-anchor="start">string</text>
+        <text x="740.27" y="80.5" class="m-label er-attr-name t-code" text-anchor="end">recipient_id</text>
+      </g>
+      <g class="m-node m-field" id="mcf573d__field__silver_5fawards__recipient_5fname" data-role="member">
+        <text x="483.66" y="102.5" class="m-label er-attr-type t-code" text-anchor="start">string</text>
+        <text x="740.27" y="102.5" class="m-label er-attr-name t-code" text-anchor="end">recipient_name</text>
+      </g>
+      <g class="m-node m-field" id="mcf573d__field__silver_5fawards__awarding_5fagency" data-role="member">
+        <text x="483.66" y="124.5" class="m-label er-attr-type t-code" text-anchor="start">string</text>
+        <text x="740.27" y="124.5" class="m-label er-attr-name t-code" text-anchor="end">awarding_agency</text>
+      </g>
+      <g class="m-node m-field" id="mcf573d__field__silver_5fawards__awarding_5fsub_5fagency" data-role="member">
+        <text x="483.66" y="146.5" class="m-label er-attr-type t-code" text-anchor="start">string</text>
+        <text x="740.27" y="146.5" class="m-label er-attr-name t-code" text-anchor="end">awarding_sub_agency</text>
+      </g>
+      <g class="m-node m-field" id="mcf573d__field__silver_5fawards__contract_5faward_5ftype" data-role="member">
+        <text x="483.66" y="168.5" class="m-label er-attr-type t-code" text-anchor="start">string</text>
+        <text x="740.27" y="168.5" class="m-label er-attr-name t-code" text-anchor="end">contract_award_type</text>
+      </g>
+      <g class="m-node m-field" id="mcf573d__field__silver_5fawards__start_5fdate" data-role="member">
+        <rect x="481.66" y="183.5" width="18.67" height="14" rx="2" ry="2" class="er-key-badge"/>
+        <text x="491" y="190.5" class="m-label er-key-badge-text t-micro" text-anchor="middle">FK</text>
+        <text x="508.33" y="190.5" class="m-label er-attr-type t-code" text-anchor="start">date</text>
+        <text x="740.27" y="190.5" class="m-label er-attr-name t-code" text-anchor="end">start_date</text>
+      </g>
+      <g class="m-node m-field" id="mcf573d__field__silver_5fawards__end_5fdate" data-role="member">
+        <text x="483.66" y="212.5" class="m-label er-attr-type t-code" text-anchor="start">date</text>
+        <text x="740.27" y="212.5" class="m-label er-attr-name t-code" text-anchor="end">end_date</text>
+      </g>
+      <g class="m-node m-field" id="mcf573d__field__silver_5fawards__award_5famount" data-role="member">
+        <text x="483.66" y="234.5" class="m-label er-attr-type t-code" text-anchor="start">decimal</text>
+        <text x="740.27" y="234.5" class="m-label er-attr-name t-code" text-anchor="end">award_amount</text>
+      </g>
+      <g class="m-node m-field" id="mcf573d__field__silver_5fawards__total_5foutlays" data-role="member">
+        <text x="483.66" y="256.5" class="m-label er-attr-type t-code" text-anchor="start">decimal</text>
+        <text x="740.27" y="256.5" class="m-label er-attr-name t-code" text-anchor="end">total_outlays</text>
+      </g>
+      <g class="m-node m-field" id="mcf573d__field__silver_5fawards__naics_5fcode" data-role="member">
+        <text x="483.66" y="278.5" class="m-label er-attr-type t-code" text-anchor="start">string</text>
+        <text x="740.27" y="278.5" class="m-label er-attr-name t-code" text-anchor="end">naics_code</text>
+      </g>
+      <g class="m-node m-field" id="mcf573d__field__silver_5fawards__naics_5fdescription" data-role="member">
+        <text x="483.66" y="300.5" class="m-label er-attr-type t-code" text-anchor="start">string</text>
+        <text x="740.27" y="300.5" class="m-label er-attr-name t-code" text-anchor="end">naics_description</text>
+      </g>
+      <g class="m-node m-field" id="mcf573d__field__silver_5fawards__psc_5fcode" data-role="member">
+        <text x="483.66" y="322.5" class="m-label er-attr-type t-code" text-anchor="start">string</text>
+        <text x="740.27" y="322.5" class="m-label er-attr-name t-code" text-anchor="end">psc_code</text>
+      </g>
+      <g class="m-node m-field" id="mcf573d__field__silver_5fawards__psc_5fdescription" data-role="member">
+        <text x="483.66" y="344.5" class="m-label er-attr-type t-code" text-anchor="start">string</text>
+        <text x="740.27" y="344.5" class="m-label er-attr-name t-code" text-anchor="end">psc_description</text>
+      </g>
+      <g class="m-node m-field" id="mcf573d__field__silver_5fawards__place_5fof_5fperformance_5fstate_5fcode" data-role="member">
+        <text x="483.66" y="366.5" class="m-label er-attr-type t-code" text-anchor="start">string</text>
+        <text x="740.27" y="366.5" class="m-label er-attr-name t-code" text-anchor="end">place_of_performance_state_code</text>
+      </g>
+      <g class="m-node m-field" id="mcf573d__field__silver_5fawards__place_5fof_5fperformance_5fzip5" data-role="member">
+        <text x="483.66" y="388.5" class="m-label er-attr-type t-code" text-anchor="start">string</text>
+        <text x="740.27" y="388.5" class="m-label er-attr-name t-code" text-anchor="end">place_of_performance_zip5</text>
+      </g>
+    </g>
+    <g class="m-node m-node--rect" id="mcf573d__node__silver_5ftransactions" data-role="vertex">
+      <rect x="868.27" y="97.75" width="231.17" height="320" class="m-shape"/>
+      <rect x="868.27" y="97.75" width="231.17" height="34" class="m-shape er-header"/>
+      <line x1="868.27" y1="131.75" x2="1099.44" y2="131.75" class="er-divider"/>
+      <text x="983.85" y="114.75" class="m-label t-label-strong" text-anchor="middle">silver_transactions</text>
+      <g class="m-node m-field" id="mcf573d__field__silver_5ftransactions__transaction_5fpk" data-role="member">
+        <rect x="874.27" y="135.75" width="19.12" height="14" rx="2" ry="2" class="er-key-badge"/>
+        <text x="883.83" y="142.75" class="m-label er-key-badge-text t-micro" text-anchor="middle">PK</text>
+        <text x="901.39" y="142.75" class="m-label er-attr-type t-code" text-anchor="start">string</text>
+        <text x="1091.44" y="142.75" class="m-label er-attr-name t-code" text-anchor="end">transaction_pk</text>
+      </g>
+      <g class="m-node m-field" id="mcf573d__field__silver_5ftransactions__generated_5finternal_5fid" data-role="member">
+        <rect x="874.27" y="157.75" width="18.67" height="14" rx="2" ry="2" class="er-key-badge"/>
+        <text x="883.6" y="164.75" class="m-label er-key-badge-text t-micro" text-anchor="middle">FK</text>
+        <text x="900.94" y="164.75" class="m-label er-attr-type t-code" text-anchor="start">string</text>
+        <text x="1091.44" y="164.75" class="m-label er-attr-name t-code" text-anchor="end">generated_internal_id</text>
+      </g>
+      <g class="m-node m-field" id="mcf573d__field__silver_5ftransactions__award_5fid" data-role="member">
+        <text x="876.27" y="186.75" class="m-label er-attr-type t-code" text-anchor="start">string</text>
+        <text x="1091.44" y="186.75" class="m-label er-attr-name t-code" text-anchor="end">award_id</text>
+      </g>
+      <g class="m-node m-field" id="mcf573d__field__silver_5ftransactions__mod" data-role="member">
+        <text x="876.27" y="208.75" class="m-label er-attr-type t-code" text-anchor="start">string</text>
+        <text x="1091.44" y="208.75" class="m-label er-attr-name t-code" text-anchor="end">mod</text>
+      </g>
+      <g class="m-node m-field" id="mcf573d__field__silver_5ftransactions__award_5ftype" data-role="member">
+        <text x="876.27" y="230.75" class="m-label er-attr-type t-code" text-anchor="start">string</text>
+        <text x="1091.44" y="230.75" class="m-label er-attr-name t-code" text-anchor="end">award_type</text>
+      </g>
+      <g class="m-node m-field" id="mcf573d__field__silver_5ftransactions__action_5fdate" data-role="member">
+        <rect x="874.27" y="245.75" width="18.67" height="14" rx="2" ry="2" class="er-key-badge"/>
+        <text x="883.6" y="252.75" class="m-label er-key-badge-text t-micro" text-anchor="middle">FK</text>
+        <text x="900.94" y="252.75" class="m-label er-attr-type t-code" text-anchor="start">date</text>
+        <text x="1091.44" y="252.75" class="m-label er-attr-name t-code" text-anchor="end">action_date</text>
+      </g>
+      <g class="m-node m-field" id="mcf573d__field__silver_5ftransactions__transaction_5famount" data-role="member">
+        <text x="876.27" y="274.75" class="m-label er-attr-type t-code" text-anchor="start">decimal</text>
+        <text x="1091.44" y="274.75" class="m-label er-attr-name t-code" text-anchor="end">transaction_amount</text>
+      </g>
+      <g class="m-node m-field" id="mcf573d__field__silver_5ftransactions__recipient_5fname" data-role="member">
+        <text x="876.27" y="296.75" class="m-label er-attr-type t-code" text-anchor="start">string</text>
+        <text x="1091.44" y="296.75" class="m-label er-attr-name t-code" text-anchor="end">recipient_name</text>
+      </g>
+      <g class="m-node m-field" id="mcf573d__field__silver_5ftransactions__awarding_5fagency" data-role="member">
+        <text x="876.27" y="318.75" class="m-label er-attr-type t-code" text-anchor="start">string</text>
+        <text x="1091.44" y="318.75" class="m-label er-attr-name t-code" text-anchor="end">awarding_agency</text>
+      </g>
+      <g class="m-node m-field" id="mcf573d__field__silver_5ftransactions__awarding_5fsub_5fagency" data-role="member">
+        <text x="876.27" y="340.75" class="m-label er-attr-type t-code" text-anchor="start">string</text>
+        <text x="1091.44" y="340.75" class="m-label er-attr-name t-code" text-anchor="end">awarding_sub_agency</text>
+      </g>
+      <g class="m-node m-field" id="mcf573d__field__silver_5ftransactions__naics_5fcode" data-role="member">
+        <text x="876.27" y="362.75" class="m-label er-attr-type t-code" text-anchor="start">string</text>
+        <text x="1091.44" y="362.75" class="m-label er-attr-name t-code" text-anchor="end">naics_code</text>
+      </g>
+      <g class="m-node m-field" id="mcf573d__field__silver_5ftransactions__naics_5fdescription" data-role="member">
+        <text x="876.27" y="384.75" class="m-label er-attr-type t-code" text-anchor="start">string</text>
+        <text x="1091.44" y="384.75" class="m-label er-attr-name t-code" text-anchor="end">naics_description</text>
+      </g>
+      <g class="m-node m-field" id="mcf573d__field__silver_5ftransactions___5fsilver_5floaded_5fat" data-role="member">
+        <text x="876.27" y="406.75" class="m-label er-attr-type t-code" text-anchor="start">datetime</text>
+        <text x="1091.44" y="406.75" class="m-label er-attr-name t-code" text-anchor="end">_silver_loaded_at</text>
+      </g>
+    </g>
+    <g class="m-node m-edge" id="mcf573d__edge__silver_5fcalendar__silver_5fawards__0" data-role="connector">
+      <path d="M 355.66 337 L 475.66 337" class="m-path" marker-start="url(#mcf573d__mk-only-one)" marker-end="url(#mcf573d__mk-zero-many)"/>
+      <g class="m-edge-label">
+        <rect x="307.73" y="311.7" width="215.87" height="22.3" rx="2" ry="2" class="m-pill-bg"/>
+        <text x="415.66" y="322.85" class="m-label t-edge" text-anchor="middle">calendar_date = start_date (client FY/Q)</text>
+      </g>
+    </g>
+    <g class="m-node m-edge" id="mcf573d__edge__silver_5fcalendar__silver_5ftransactions__0" data-role="connector">
+      <path d="M 355.66 337 L 391.66 337 L 391.66 444.5 L 983.85 444.5 L 983.85 417.75" class="m-path" marker-start="url(#mcf573d__mk-only-one)" marker-end="url(#mcf573d__mk-zero-many)"/>
+      <g class="m-edge-label">
+        <rect x="610.59" y="433.35" width="154.33" height="22.3" rx="2" ry="2" class="m-pill-bg"/>
+        <text x="687.76" y="444.5" class="m-label t-edge" text-anchor="middle">calendar_date = action_date</text>
+      </g>
+    </g>
+    <g class="m-node m-edge" id="mcf573d__edge__silver_5fawards__silver_5ftransactions__0" data-role="connector">
+      <path d="M 748.27 212.5 L 868.27 212.5" class="m-path" marker-start="url(#mcf573d__mk-only-one)" marker-end="url(#mcf573d__mk-zero-many)"/>
+      <g class="m-edge-label">
+        <rect x="748.31" y="201.35" width="119.93" height="22.3" rx="2" ry="2" class="m-pill-bg"/>
+        <text x="808.27" y="212.5" class="m-label t-edge" text-anchor="middle">generated_internal_id</text>
+      </g>
+    </g>
+  </g>
+</svg>
